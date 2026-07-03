@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Movi Game — Guess the Bollywood Movie</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <h1>🎬 Movi Game</h1>
+      <p class="subtitle">Guess the Hindi movie from a one-sentence clue</p>
+    </header>
+
+    <main class="card">
+      <div class="stats">
+        <div class="stat"><span class="stat-value" id="score">0</span><span class="stat-label">Score</span></div>
+        <div class="stat"><span class="stat-value" id="streak">0</span><span class="stat-label">Streak</span></div>
+        <div class="stat"><span class="stat-value" id="round">1</span><span class="stat-label">Round</span></div>
+        <div class="stat"><span class="stat-value" id="best">0</span><span class="stat-label">Best</span></div>
+      </div>
+
+      <div class="clue-box">
+        <p class="clue-label">CLUE</p>
+        <p id="clue-text">Loading...</p>
+      </div>
+
+      <form id="guess-form" autocomplete="off">
+        <input type="text" id="guess-input" placeholder="Type the movie name..." />
+        <button type="submit">Guess</button>
+      </form>
+
+      <div class="controls">
+        <button id="hint-btn" type="button">💡 Hint (-2 pts)</button>
+        <button id="skip-btn" type="button">⏭ Skip</button>
+      </div>
+
+      <p id="feedback" class="feedback"></p>
+      <p id="hint-text" class="hint-text"></p>
+    </main>
+
+    <footer class="footer">
+      <p><span id="movie-count">0</span> movies in the database. Good luck! 🍿</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
